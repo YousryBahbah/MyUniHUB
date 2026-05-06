@@ -12,7 +12,7 @@ namespace My_Uni_Hub.Controllers.User
         [HttpGet("")]
         public IActionResult Index()
         {
-            return View("Chat");  // يعرض صفحة Views/User/Chat/Index.cshtml
+            return View("Chat");  
         }
     }
 }
